@@ -1,0 +1,5 @@
+Mean: 7.0
+Median: 7.0
+Mode: 1.0
+Variance: 15.166666666666666
+Standard Deviation: 3.8944404818493075
